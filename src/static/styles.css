@@ -88,7 +88,9 @@ section h3 {
 }
 
 .participants-list {
-  margin-left: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   color: #334155;
 }
 
@@ -96,8 +98,45 @@ section h3 {
   margin-bottom: 4px;
 }
 
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.participant-email {
+  font-size: 0.94rem;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+.participant-remove-btn {
+  min-width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #fecaca;
+  background-color: #fff1f2;
+  color: #b91c1c;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.participant-remove-btn:hover {
+  background-color: #ffe4e6;
+  transform: scale(1.05);
+}
+
 .participants-list .empty {
-  list-style-type: circle;
+  padding: 6px 0;
   color: #64748b;
   font-style: italic;
 }
